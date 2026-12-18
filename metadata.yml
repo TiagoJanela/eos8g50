@@ -39,13 +39,13 @@ License: MIT
 Contributor: arnaucoma24
 Incorporation Date: '2025-08-27'
 Last Packaging Date: '2026-10-30'
-Release: v2.0.0
+Release: v1.0.0
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos8g50.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos8g50
 Docker Architecture:
   - AMD64
   - ARM64
-Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos8g50_v2.sif
+Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos8g50_v1.sif
 Model Size: 878.0
 Environment Size: 1851.0
 Image Size: 4393.88

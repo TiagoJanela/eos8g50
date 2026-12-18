@@ -47,7 +47,7 @@ _10 of 15 columns are shown_
 - **DockerHub**: [https://hub.docker.com/r/ersiliaos/eos8g50](https://hub.docker.com/r/ersiliaos/eos8g50)
 - **Docker Architecture:** `AMD64`, `ARM64`
 - **S3 Storage**: [https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos8g50.zip](https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos8g50.zip)
-- **Apptainer**: [https://models-sif.s3.eu-north-1.amazonaws.com/eos8g50_v2.sif](https://models-sif.s3.eu-north-1.amazonaws.com/eos8g50_v2.sif)
+- **Apptainer**: [https://models-sif.s3.eu-north-1.amazonaws.com/eos8g50_v1.sif](https://models-sif.s3.eu-north-1.amazonaws.com/eos8g50_v1.sif)
 
 ### Resource Consumption
 - **Model Size (Mb):** `878`
